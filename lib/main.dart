@@ -148,7 +148,7 @@ class AnimalHomePage extends StatelessWidget {
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
                               fontSize: 12,
-                              color: Colors.grey,
+                              color: Colors.grey, //grey
                               fontStyle: FontStyle.italic,
                             ),
                           ),
